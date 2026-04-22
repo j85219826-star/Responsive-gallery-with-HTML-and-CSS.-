@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Gallery</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            background-color: #f0f2f5;
+        }
+
+        .gallery {
+            display: grid;
+            /* Corrected: Added missing closing parenthesis */
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+                .gallery-item {
+            background-color: aliceblue;
+            border-radius: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden; /* Keeps image corners rounded */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px; /* Set a fixed height for uniformity */
+            object-fit: cover;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Nature Gallery</h1>
+
+    <!-- All items are now inside ONE gallery container -->
+    <div class="gallery">
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjb3wjXm6cHAqKOY8gvsrMjwK315S3ptrbIA&s" alt="Nature 1"/>
+        </div>
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRay3M2P2hLRr0Ez4cZbyLq8JDaeCZAbiM7xA&s" alt="Nature 2"/>
+        </div>
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCCdjqzI3XqHklu0bq5Qh4kkNOW9sPMh7Jeg&s" alt="Nature 3"/>
+        </div>
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7VHaFjiPIs8EpbOHMy_u5JS96Teo1IG0rJA&s" alt="Nature 4"/>
+        </div>
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSffeyQDvIkX3g6Rs8mz2N4TGUVPPu3z-WXbQ&s" alt="Nature 5"/>
+        </div>
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUem4lhUAxSLvdOzUyfPsKtOydX-_AhR-KvA&s" alt="Nature 6"/>
+        </div>
+         <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd6A33zrFU88fRRdURzhICuj2b3YAkG70NGw&s" alt="Nature 7"/>
+        </div>
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ-T_8MgGeh2iMNDb7UB4gFg1PIq2hEGuTJQ&s" alt="Nature 8"/>
+        </div>
+    </div>
+
+</body>
+</html>
